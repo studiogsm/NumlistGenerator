@@ -1,0 +1,23 @@
+# Generated wordlist output files - usually very large
+*.txt
+*.lst
+*.dict
+
+# Keep the release binary
+!NumlistGenerator.exe
+
+# Windows system files
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Python build artifacts (if source added later)
+__pycache__/
+*.py[cod]
+dist/
+build/
+*.spec
+
+# Editors
+.vscode/
+.idea/
